@@ -1,8 +1,8 @@
 class Launchkeeper < Formula
   desc "Autoruns for macOS: inventory, control and cleanup of what starts automatically"
   homepage "https://github.com/tietjen/launchkeeper"
-  url "https://github.com/tietjen/launchkeeper/releases/download/v0.15.0/launchkeeper-v0.15.0-macos-universal.tar.gz"
-  sha256 "ed83acffef3cc1b11f1c75b3fdc2cb5f7de459dbc20584bfe004f37a546a5747"
+  url "https://github.com/tietjen/launchkeeper/releases/download/v0.16.0/launchkeeper-v0.16.0-macos-universal.tar.gz"
+  sha256 "ba6765fb3712fbb791121fba8acdb9dbba5381c39cce377ba6c0f691cf5db606"
   license "MIT"
 
   depends_on macos: :sonoma

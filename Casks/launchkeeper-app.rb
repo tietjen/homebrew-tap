@@ -1,6 +1,6 @@
 cask "launchkeeper-app" do
-  version "1.8.0"
-  sha256 "35ba2aa489ae1f8ba6e1767b33a05e7bf48f37380f38d1c8d1d1a9e6218fe0d3"
+  version "1.9.0"
+  sha256 "2b5f027867db9424b6c3ad43dc0f25b8ab132356643cb6d1d876cb1116da148e"
 
   url "https://github.com/tietjen/launchkeeper-app/releases/download/v#{version}/LaunchKeeper-#{version}.dmg"
   name "LaunchKeeper"
